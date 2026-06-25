@@ -136,4 +136,4 @@ All steps are logged to `reports/pipeline.log`.
 
 **Dhanush R**  
 B.E. Computer Science Engineering, VVCE Mysuru (2026)  
-[LinkedIn](https://linkedin.com/in/dhanushr) · [Portfolio](https://dhanushr10.github.io)
+[LinkedIn](www.linkedin.com/in/dhanush-r-dhanu) · [Portfolio](https://dhanushr10.github.io)
